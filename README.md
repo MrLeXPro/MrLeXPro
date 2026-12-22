@@ -17,3 +17,5 @@ On choisit la longueur et les types de caractères, un indicateur donne la force
 Réseau et systèmes : pfSense, switchs, Active Directory, Debian
 
 Code : HTML, CSS, JavaScript, PHP, PowerShell
+
+Des bases en : Java, Kotlin, SQL
