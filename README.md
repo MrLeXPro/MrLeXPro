@@ -1,6 +1,6 @@
 # MrLeXPro
 
-Étudiant en BTS CIEL, option informatique et réseaux. Ce qui m'intéresse, c'est le réseau et la cybersécurité. Ici, je mets les outils web que je code à côté.
+Étudiant en BTS CIEL, option informatique et réseaux. Mon domaine, c'est le réseau, et je m'intéresse aussi à la cybersécurité. Les projets ici sont des petits outils web faits pour m'entraîner.
 
 Je cherche une alternance en informatique pour la rentrée 2027.
 
